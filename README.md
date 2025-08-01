@@ -14,7 +14,7 @@
 
 📫 How to reach me:
 - 📷 [Instagram: @desh_bhushan_07](https://www.instagram.com/desh_bhushan_07/)
-- 💼 [LinkedIn: deshbhushan](https://www.linkedin.com/in/deshbhushan) *(Optional but highly recommended)*
+- 💼 [LinkedIn: deshbhushan](https://www.linkedin.com/in/deshbhushan)
 
 🌱 Fun fact: I love solving problems and building things from scratch.  
 🎯 Goal: Become a software engineer and build impactful digital products.
