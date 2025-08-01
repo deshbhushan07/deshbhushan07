@@ -1,4 +1,4 @@
-👋 Hi there, I'm DeshBhushan (@deshbhushan07)
+👋 Hi there, I'm Deshbhushan (@deshbhushan07)
 
 🔭 I’m an aspiring **Full-Stack Web Developer** with a strong interest in modern technologies and clean UI/UX.
 
