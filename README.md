@@ -1,23 +1,34 @@
-👋 Hi there, I'm Deshbhushan (@deshbhushan07)
+Hey, I'm Deshbhushan Chougule 👋
 
-🔭 I’m an aspiring **Full-Stack Web Developer** with a strong interest in modern technologies and clean UI/UX.
+Software Developer | Generative AI Enthusiast
 
-💡 I’m currently learning:
-- 🔹 HTML, CSS, JavaScript
-- 🔹 Flutter & Dart
-- 🔹 Spring Boot, MySQL & MongoDB
+Passionate about building modern digital solutions, solving real-world problems, and exploring emerging technologies.
 
-💻 Projects I’m working on:
-- 📊 Web dashboards using Spring Boot + MongoDB
-- 🥛 Dairy App using Flutter & Hive
+⚡ Tech Stack
 
+Python · Java · JavaScript · TypeScript  
+React · Next.js · Flutter · Tailwind CSS  
+Firebase · Supabase · PostgreSQL · Git
+
+💼 Selected Projects
+
+- DRL Transport Management — Transport operations and financial management application.
+- Pant Krupa Paper Board — Industrial website with dynamic content management.
+- SC Global Imports & Exports — Professional business website.
+- RK Fitness — Gym membership and payment management system.
+
+🌱 Currently Learning
+
+Python · Generative AI · LLMs · RAG · AI Agents · FastAPI
+
+🤝 Let's Connect
+
+Open to opportunities, collaborations, and innovative projects.
 
 📫 How to reach me:
 - 📷 [Instagram: @desh_bhushan_07](https://www.instagram.com/desh_bhushan_07/)
 - 💼 [LinkedIn: deshbhushan](https://www.linkedin.com/in/deshbhushan)
 
-🌱 Fun fact: I love solving problems and building things from scratch.  
-🎯 Goal: Become a software engineer and build impactful digital products.
+Always learning. Always building. Always evolving.
 
----
 
